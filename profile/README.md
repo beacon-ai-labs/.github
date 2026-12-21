@@ -1,4 +1,4 @@
-**DeepSeek Harness plugins** · [DSH Explore](#dsh-explore) · [Dongleya](#dongleya)
+**DeepSeek Harness plugins** · [DSH Explore](#user-content-dsh-explore) · [Dongleya](#user-content-dongleya)
 
 ## DSH Explore
 

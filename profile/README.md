@@ -2,7 +2,9 @@
 
 ## DSH Explore
 
-**Find interactive AI projects and remix the ones you love.** Describe an idea in chat or browse the gallery. Open a game, a 3D world or a musical instrument and try it without signing in.
+**[DSH Explore](https://dshapp.ai/) is the interactive AI project gallery from Beacon AI Labs.** Play games, explore 3D scenes and try creative tools in your browser without signing in. The optional DeepSeek Harness community plugin lets you find projects in chat.
+
+**[Try Sun Pillar](https://dshapp.ai/w/5eed1215-26a2-5207-af9d-e8046bc591a5?play=1&utm_source=github&utm_medium=referral&utm_campaign=org_play&utm_content=sun)** · Move the slider from 0.5° to 6°. How does the height of the light above the sun change? [MIT-licensed source by Aliaksei Karatynski](https://github.com/astronomer-alkor/sun-pillar)
 
 <table>
 <tr>
@@ -29,7 +31,7 @@ Play a sentence like a piano.
 
 > **Try in chat** · Find a galaxy and a musical toy in DSH Explore. Help me build a night sky where each star sings a note. When I draw a constellation, play the stars in order.
 
-**[Explore the gallery](https://dshapp.ai/gallery?lang=en)** · [Install DSH Explore](https://dshapp.ai/?lang=en#install) · [Repository](https://github.com/beacon-ai-labs/dsh-explore)
+**[Explore the gallery](https://dshapp.ai/gallery)** · [Install the DeepSeek Harness plugin](https://dshapp.ai/plugin) · [Repository](https://github.com/beacon-ai-labs/dsh-explore)
 
 ## Dongleya
 
